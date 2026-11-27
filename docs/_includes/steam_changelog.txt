@@ -1,3 +1,38 @@
+<b>v0.15.26</b> (2026.11.27)
+- [Balance] Fluid Cannon water bursts into firefoam where it lands near a fire
+- [AI] Gathering raiders wait near where they arrived instead of wandering into your ship for food or gear
+- [AI] Raiders arrive fed and rested, and ignore their needs during a raid unless starving
+- [UI/UX] Fix errors from ship hail popups after a call ended, and a popup that could stay open
+- [UI/UX] Fix an error when selecting several devices together with part of a larger device
+- [UI/UX] Fix an error when hovering the starmap's Select list after the map changed
+- [UI/UX] Fix temperature changes could show wrong values, like a star's heat per hour in Fahrenheit
+- [UI/UX] Fix the Sections overlay button tooltip did not show its F10 hotkey
+- [UI/UX] Fix missing body part slots in Surgery would not show their pending install
+- [UI/UX] Fix an empty box next to Cancel when a ship was on its way for a gift or guests
+- [UI/UX] Show why a colonist is too tired for an expedition in the crew list
+- [UI/UX] Fix Configure was missing for several selected devices that already had a fuel set
+- [Graphics] Fix the space background could keep its default colors in a new game until the ship moved
+- [Graphics] Fix the tractor beam was drawn under the roofs when zoomed out
+- [Graphics] Fix a tractor beam destroyed while pulling could leave its beam frozen on screen
+- [Graphics] Fix a drone with a destroyed Mini Jet still looked like it was flying
+- [Bug] Fix crafting orders could be lost when loading a save
+- [Bug] Fix a finished delivery quest could vanish from the quest log after its ship was gone
+- [Bug] Fix an error when a colonist picked up part of a pile being moved
+- [Bug] Fix a new game could break when it started in a location with a space storm
+- [Bug] Fix a colonist's "Science Project" with a Crawler could wait forever for an experiment that never started
+- [Bug] Fix NPC ships arriving in your location would never hail, trade with or attack you
+- [Bug] Fix NPC ships would react alike whatever their faction, so pirates gave gifts as often as the Sentinel
+- [Bug] Fix NPC ships would never flee from hostile ships they fear
+- [Bug] Fix an error when NPC ships far from your ship reacted to a ship in hyperspace
+- [Bug] Fix meteor showers, asteroid fields and micrometeoroids could strike the moment you arrived
+- [Bug] Fix UI flashing and speed and camera resets while flying a ship too big for its map
+- [Bug] Fix Fluid Cannon shots at a fire were stopped by downed enemies in the way
+- [Bug] Fix ejected items, or items whose storing order was cancelled, were hauled straight back
+- [Bug] Fix a late game side quest never appeared after one of the endings (no spoilers)
+- [Bug] Fix a delivery quest could stay open forever after its ship was destroyed
+- [Bug] Fix a pirate's demand that could not be paid would end with nothing happening
+
+
 <b>v0.15.25</b> (2026.11.21)
 - [UI/UX] Fix clicking a link in a popup could open an item from an earlier popup
 - [Bug] Fix starting colonists could appear on a corner floor outside the hull and get stuck there
