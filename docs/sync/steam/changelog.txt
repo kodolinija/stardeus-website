@@ -1,3 +1,78 @@
+<b>v0.15.27</b> (2026.12.11)
+- [Balance] Jet Suits, Combat Suits, their helmets, firearms and the Heavy Laser no longer need Lead
+- [Balance] The Energy Rifle is made with Battery Cells instead of a Nuclear Cell
+- [Balance] Social fights are a short scuffle now, a couple of blows that leave bruises and scratches
+- [Balance] Social stabbings leave a light wound and no longer cripple or kill
+- [Balance] Used items sell for a quarter of their price (was half), items taken from the dead for a tenth (was a quarter)
+- [AI] Lovers no longer sneak off for an intimate moment during a raid or ship combat
+- [Performance] Speed up the game when raiders or crew keep trying to cross areas too hot or airless for them
+- [UI/UX] Closing the Quests window no longer rings the quest tracker; Show rings from its button to the tracker
+- [UI/UX] The first few expedition launches ring the expedition's widget at the top of the screen
+- [UI/UX] Fix a colonist who joined from another faction still showed that faction in their panel
+- [UI/UX] Fix a new quest guest could show as an enemy for a moment
+- [UI/UX] Fix the Paint tool could cause an error report popup
+- [UI/UX] Fix hovering a projectile in the Tractor Beam's list did not highlight it
+- [UI/UX] Fix a Breach Capsule that missed its landing could raise its incoming alert again
+- [UI/UX] Fix Ctrl+F1 in ship combat opened the bug report form instead of firing the first battle station
+- [UI/UX] Fix Organ Storage could show a stored part's old quality until the game was reloaded
+- [Mods] Add Condition.CanBeFatal: a condition that goes on to Fatal names it as the stage after Critical
+- [Misc] Beings grown in a Cloning Pod now come out as adults instead of 0 years old
+- [Translations] Fix the Nuclear Reactor's power showed in kW instead of MW in Chinese and Spanish
+- [Bug] Fix Resource Miners ignored the Mining Output modifier
+- [Bug] Fix mining quests could ask for more than an expedition can mine on ships with several shuttles
+- [Bug] Fix some deposits in older saves could be mined without end, or stop Resource Miners too early
+- [Bug] Fix traders would not restock until the game was loaded again
+- [Bug] Fix material capsules could hold Scrap Metal
+- [Bug] Fix an error when loading a game saved after a sector was nuked
+- [Bug] Fix destroyed Matter Reactors exploding as often on Peaceful and Relaxing as on Balanced
+- [Bug] Fix some space events could not happen in a new game until the ship first moved
+- [Bug] Fix a raider who swore allegiance would join with no trust in the AI at all
+- [Bug] Fix a downed guest could swear allegiance like a raider and end up neither crew nor guest
+- [Bug] Fix organs could be removed from a downed guest without the Asimov Override
+- [Bug] Fix a downed colonist who recovered could keep a rescue task nobody could do
+- [Bug] Fix NPC ships could stop roaming around after a long flight
+- [Bug] Fix expedition shuttles and cargo copters flew at a speed that depended on the frame rate or game speed
+- [Bug] Fix a person in a robot frame could be sold without the Asimov Override
+- [Bug] Fix stripping a patient on a Surgery Hub could let them walk off mid-operation
+- [Bug] Fix guests and sleepers in stasis were upset when a colonist was sold
+- [Bug] Fix a colonist in a livable room did not use up its oxygen when wearing a space suit
+- [Bug] Fix parties could stop for good after a colonist died before their birthday or wedding party
+- [Bug] Fix colonists under 18 could fall in love and start relationships
+- [Bug] Fix colonists under 18 could get the Gigolo or Hooker trait, or go streaking in a breakdown
+- [Bug] Fix the bio and name of a colonist under 18 could show their sexual orientation
+- [Bug] Fix colonists in sealed suits could stop walking with "Unsafe conditions" when stepping into vacuum
+- [Bug] Fix a colonist killed while being restrained in a breakdown got no death notice
+- [Bug] Fix restraining a colonist in a breakdown would change their combat reaction for good
+- [Bug] Fix ships would not offer trades, gifts or quests on their own during a game's first month
+- [Bug] Fix an Ice Maker lost the ice that no longer fit into its storage
+- [Bug] Fix story events after a black hole or Void Ripper warp could still belong to the sector the ship had left
+- [Bug] Fix Engine Failure could blow up a Precision Thruster while it recharged
+- [Bug] Fix food in a Pet Bowl would feed pets up to eight times what it was worth
+- [Bug] Fix food in a Tube Feeder would feed colonists up to eight times what it was worth
+- [Bug] Fix charts spanning more than 900 days logged an error and bunched their time lines at one edge
+- [Bug] Fix colonists over 64 never grew older, and those over 32 aged twice as fast
+- [Bug] Fix an open colonist or animal panel kept showing the old age after a birthday until selected again
+- [Bug] Fix sandbox mode could send any two selected beings to make love, also colonists under 18 or beings of different species
+- [Bug] Fix a colonist whose relationship ended still counted as having a lover or spouse until the game was reloaded, so they could not marry again
+- [Bug] Fix "Organ failure" and "Component failure" could strike raiders, guests and visitors instead of your colony
+- [Bug] Fix automatic body part installs could pick the worse of two parts
+- [Bug] Fix deadly conditions such as Hypoxia or Starvation showed Irreparable instead of Fatal as their next stage
+- [Bug] Fix the surgery list showed Incapacitated in green
+- [Bug] Fix the log could say a fight started because of the fight itself
+- [Bug] Fix another case of a rare crash while drawing text
+- [Bug] Fix Copy Config could mix up a crafter's orders when it had two orders for the same item
+- [Bug] Fix crew bots and drones could break the ship's own locked doors to reach an enemy
+- [Bug] Fix Nanobot Hives could build forbidden blueprints
+- [Bug] Fix bodies could keep rotting at full speed in a Morgue or Mechuary
+- [Bug] Fix rotted-out body parts stayed in Organ Storage until the game was reloaded
+- [Bug] Fix ruined body parts could come back in good shape after a reload
+- [Bug] Fix a Weapons Locker or other storage could ignore its filter until it was rebuilt
+- [Bug] Fix the Winch Hook could drag the ship's own hull solar panels into its hull and break its armored floors
+- [Bug] Fix a blocked section move could still break the floors in its way
+- [Bug] Fix a rescuer could pick up and drop a downed colonist over and over when the AutoDoc was out of reach
+- [Bug] Fix a damaged brain, heart or liver could be removed without the Asimov Override
+
+
 <b>v0.15.26</b> (2026.11.27)
 - [Balance] Fluid Cannon water bursts into firefoam where it lands near a fire
 - [AI] Gathering raiders wait near where they arrived instead of wandering into your ship for food or gear
